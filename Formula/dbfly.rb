@@ -7,16 +7,16 @@ class Dbfly < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/bbhcoder/dbfly/releases/download/v0.1.0/dbfly-darwin-aarch64.tar.gz"
-      sha256 "REPLACE_WITH_MACOS_ARM64_SHA256"
+      sha256 "95fa7287b8e0ca73b35c06b9e67952cd1fe631fcd41dec051d9cee19b0864d6d"
     else
       url "https://github.com/bbhcoder/dbfly/releases/download/v0.1.0/dbfly-darwin-x86_64.tar.gz"
-      sha256 "REPLACE_WITH_MACOS_X64_SHA256"
+      sha256 ""
     end
   end
 
   on_linux do
     url "https://github.com/bbhcoder/dbfly/releases/download/v0.1.0/dbfly-linux-x86_64.tar.gz"
-    sha256 "REPLACE_WITH_LINUX_X64_SHA256"
+    sha256 "e45b0476220a1dd1de2ac4b0e99e32f2e39c160cf92c19288d65dfdbc34df938"
   end
 
   def install
