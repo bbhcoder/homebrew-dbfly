@@ -5,12 +5,9 @@ class Dbfly < Formula
   license "MIT"
 
   on_macos do
-    if Hardware::CPU.arm?
+    on_arm do
       url "https://github.com/bbhcoder/dbfly/releases/download/v0.1.0/dbfly-darwin-aarch64.tar.gz"
       sha256 "95fa7287b8e0ca73b35c06b9e67952cd1fe631fcd41dec051d9cee19b0864d6d"
-    else
-      url "https://github.com/bbhcoder/dbfly/releases/download/v0.1.0/dbfly-darwin-x86_64.tar.gz"
-      sha256 ""
     end
   end
 
